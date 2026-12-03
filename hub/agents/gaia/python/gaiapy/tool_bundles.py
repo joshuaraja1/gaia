@@ -448,7 +448,7 @@ FULL_BUNDLES = [
             }
         ),
         description=(
-            "Search the Agent Hub for new skills, install, capture "
+            "Search for new skills, install, capture "
             "(paste/URL/folder), and remove them."
         ),
     ),

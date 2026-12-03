@@ -84,9 +84,6 @@ KNOWN: dict[str, dict[str, tuple[int, str]]] = {
     "hub/agents/gaia/python/gaiapy/stdio.py": {
         "terminal command": (1, "amd/gaia#7338"),
     },
-    "hub/agents/gaia/python/gaiapy/tool_bundles.py": {
-        "removed feature": (1, "amd/gaia#7339"),
-    },
     "src/gaia/agents/base/bootstrap.py": {
         "terminal command": (2, "amd/gaia#7338"),
     },
@@ -125,9 +122,6 @@ KNOWN: dict[str, dict[str, tuple[int, str]]] = {
     },
     "tui/internal/catalog/catalog.go": {
         "removed feature": (1, "amd/gaia#7339"),
-    },
-    "tui/internal/catalog/hub.go": {
-        "removed feature": (2, "amd/gaia#7339"),
     },
     "tui/internal/client/negotiate.go": {
         "removed feature": (1, "amd/gaia#7339"),
